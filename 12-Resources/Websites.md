@@ -1,0 +1,4 @@
+# Websites
+
+| Resource | Focus | Notes |
+| --- | --- | --- |
